@@ -1,0 +1,5 @@
+f = open("/home/mahmud/my_project/demo.txt","rt")
+x = f.readline()
+print(x)
+print(type(x))
+f.close()

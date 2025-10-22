@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.swp
+venv/
+env/
+# OS / desktop
+.DS_Store
+Thumbs.db
+# VS Code
+.vscode/
+# secrets and personal files (don't commit)
+*.key
+*.pem
+*.crt
+*.asc
+# add other folders you don't want
